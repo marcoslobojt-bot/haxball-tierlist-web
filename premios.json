@@ -129,6 +129,12 @@
           "nombre": "Saul Goodman",
           "foto": "",
           "video": "assets/premios/clip4.mp4"
+        },
+        {
+          "id": "haash",
+          "nombre": "Haash",
+          "foto": "",
+          "video": "assets/premios/clip-haash.mp4"
         }
       ]
     },
