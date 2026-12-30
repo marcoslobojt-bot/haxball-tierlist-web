@@ -10,37 +10,37 @@
         {
           "id": "dick",
           "nombre": "Dick",
-          "foto": "",
+          "foto": "assets/premios/jug-dick.webp",
           "video": ""
         },
         {
           "id": "mark",
           "nombre": "Mark",
-          "foto": "",
+          "foto": "assets/premios/jug-mark.webp",
           "video": ""
         },
         {
           "id": "biccan",
           "nombre": "Biccan",
-          "foto": "",
+          "foto": "assets/premios/jug-biccan.webp",
           "video": ""
         },
         {
           "id": "almafuerte",
           "nombre": "Almafuerte",
-          "foto": "",
+          "foto": "assets/premios/jug-almafuerte.webp",
           "video": ""
         },
         {
           "id": "fiorella",
           "nombre": "Fiorella",
-          "foto": "",
+          "foto": "assets/premios/jug-fiorella.webp",
           "video": ""
         },
         {
           "id": "paredes",
           "nombre": "Paredes",
-          "foto": "",
+          "foto": "assets/premios/jug-paredes.webp",
           "video": ""
         }
       ]
@@ -73,6 +73,25 @@
           "nombre": "Santi_adb",
           "foto": "",
           "video": "assets/premios/gol-santiadb.mp4"
+        }
+      ]
+    },
+    {
+      "id": "atajada",
+      "nombre": "Atajada del año",
+      "desc": "La que salvó el partido.",
+      "nominados": [
+        {
+          "id": "toto",
+          "nombre": "Toto",
+          "foto": "",
+          "video": "assets/premios/atajada-toto.mp4"
+        },
+        {
+          "id": "mark",
+          "nombre": "Mark",
+          "foto": "",
+          "video": "assets/premios/atajada-mark.mp4"
         }
       ]
     },
@@ -202,6 +221,68 @@
           "id": "winnerscup",
           "nombre": "Haxballeritos campeón de la primera copa oficial x4",
           "foto": "assets/premios/ph-winnerscup.webp",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "companiero",
+      "nombre": "Compañero del año",
+      "desc": "El que siempre está.",
+      "nominados": [
+        {
+          "id": "saulgoodman",
+          "nombre": "Saul Goodman",
+          "foto": "assets/premios/comp-saul.webp",
+          "video": ""
+        },
+        {
+          "id": "xlr8",
+          "nombre": "Xlr8",
+          "foto": "assets/premios/comp-xlr8.webp",
+          "video": ""
+        },
+        {
+          "id": "soul",
+          "nombre": "Soul",
+          "foto": "assets/premios/comp-soul.webp",
+          "video": ""
+        },
+        {
+          "id": "gerr",
+          "nombre": "Gerr",
+          "foto": "assets/premios/comp-gerr.webp",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "meme",
+      "nombre": "Meme del año",
+      "desc": "El meme que no paramos de mandar.",
+      "nominados": [
+        {
+          "id": "cumbiaautos",
+          "nombre": "Cumbia vendedor de autos",
+          "foto": "assets/premios/meme-cumbia-autos.webp",
+          "video": ""
+        },
+        {
+          "id": "mochimujer",
+          "nombre": "Mochi mujer",
+          "foto": "assets/premios/meme-mochi-mujer.webp",
+          "video": ""
+        },
+        {
+          "id": "cumbiakorn",
+          "nombre": "Cumbia Korn",
+          "foto": "assets/premios/meme-cumbia-korn.webp",
+          "video": ""
+        },
+        {
+          "id": "lanusbici",
+          "nombre": "Lanus y su bicicleta",
+          "foto": "assets/premios/meme-lanus-bici.webp",
           "video": ""
         }
       ]
