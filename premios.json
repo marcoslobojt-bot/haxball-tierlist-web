@@ -104,6 +104,12 @@
           "nombre": "Mark",
           "foto": "",
           "video": "assets/premios/atajada-mark.mp4"
+        },
+        {
+          "id": "enzo",
+          "nombre": "Enzo",
+          "foto": "",
+          "video": "assets/premios/atajada-enzo.mp4"
         }
       ]
     },
