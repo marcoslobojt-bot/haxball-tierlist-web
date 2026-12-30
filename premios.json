@@ -110,6 +110,12 @@
           "nombre": "Enzo",
           "foto": "",
           "video": "assets/premios/atajada-enzo.mp4"
+        },
+        {
+          "id": "lanus",
+          "nombre": "Lanus \"The Wall\" del Sur",
+          "foto": "",
+          "video": "assets/premios/atajada-lanus.mp4"
         }
       ]
     },
@@ -138,7 +144,7 @@
         },
         {
           "id": "thewall",
-          "nombre": "Lanus \"The Wall\" del sur",
+          "nombre": "Lanus \"The Wall\" del Sur",
           "foto": "",
           "video": "assets/premios/ole4.mp4"
         }
