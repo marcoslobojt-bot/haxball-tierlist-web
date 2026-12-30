@@ -36,6 +36,12 @@
           "nombre": "Fiorella",
           "foto": "",
           "video": ""
+        },
+        {
+          "id": "paredes",
+          "nombre": "Paredes",
+          "foto": "",
+          "video": ""
         }
       ]
     },
