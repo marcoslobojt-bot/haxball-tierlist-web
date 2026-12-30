@@ -1,0 +1,90 @@
+{
+  "titulo": "Premios Prime Hax 2026",
+  "bajada": "Votá una opción por categoría. Se vota una sola vez y no se puede cambiar.",
+  "categorias": [
+    { "id": "mvp", "nombre": "MVP del año", "desc": "El mejor del año, lejos.",
+      "nominados": [
+        { "id": "dick",  "nombre": "Dick",  "foto": "", "video": "" },
+        { "id": "soul",  "nombre": "Soul",  "foto": "", "video": "" },
+        { "id": "roma",  "nombre": "Roma",  "foto": "", "video": "" },
+        { "id": "mitoma","nombre": "Mitoma","foto": "", "video": "" }
+      ] },
+    { "id": "arquero", "nombre": "Mejor arquero", "desc": "El que no deja pasar nada.",
+      "nominados": [
+        { "id": "roma", "nombre": "Roma", "foto": "", "video": "" },
+        { "id": "mark", "nombre": "Mark", "foto": "", "video": "" }
+      ] },
+    { "id": "goleador", "nombre": "Goleador del año", "desc": "El que la mete siempre.",
+      "nominados": [
+        { "id": "toto",  "nombre": "Toto",  "foto": "", "video": "" },
+        { "id": "cenfe", "nombre": "Cenfe", "foto": "", "video": "" },
+        { "id": "biccan","nombre": "Biccan","foto": "", "video": "" }
+      ] },
+    { "id": "defensor", "nombre": "Mejor defensor", "desc": "El que banca el fondo.",
+      "nominados": [
+        { "id": "almafuerte", "nombre": "Almafuerte", "foto": "", "video": "" },
+        { "id": "gerr",       "nombre": "Gerr",       "foto": "", "video": "" }
+      ] },
+    { "id": "gol", "nombre": "Gol del año", "desc": "El golazo que todos se acuerdan.",
+      "nominados": [
+        { "id": "gol1", "nombre": "Golazo 1", "foto": "", "video": "assets/premios/gol1.mp4" },
+        { "id": "gol2", "nombre": "Golazo 2", "foto": "", "video": "" }
+      ] },
+    { "id": "atajada", "nombre": "Atajada del año", "desc": "La que salvó el partido.",
+      "nominados": [
+        { "id": "at1", "nombre": "Atajada 1", "foto": "", "video": "" },
+        { "id": "at2", "nombre": "Atajada 2", "foto": "", "video": "" }
+      ] },
+    { "id": "jugada", "nombre": "Jugada del año", "desc": "La jugada colectiva más linda.",
+      "nominados": [
+        { "id": "ju1", "nombre": "Jugada 1", "foto": "", "video": "" },
+        { "id": "ju2", "nombre": "Jugada 2", "foto": "", "video": "" }
+      ] },
+    { "id": "partido", "nombre": "Partido del año", "desc": "El que no se podía dejar de ver.",
+      "nominados": [
+        { "id": "pa1", "nombre": "Partido 1", "foto": "", "video": "" },
+        { "id": "pa2", "nombre": "Partido 2", "foto": "", "video": "" }
+      ] },
+    { "id": "revelacion", "nombre": "Revelación del año", "desc": "El que apareció de la nada y la rompió.",
+      "nominados": [
+        { "id": "cenfe", "nombre": "Cenfe", "foto": "", "video": "" },
+        { "id": "toto",  "nombre": "Toto",  "foto": "", "video": "" },
+        { "id": "tom",   "nombre": "Tom",   "foto": "", "video": "" }
+      ] },
+    { "id": "fichaje", "nombre": "Mejor fichaje", "desc": "La mejor incorporación del año.",
+      "nominados": [
+        { "id": "f1", "nombre": "Fichaje 1", "foto": "", "video": "" },
+        { "id": "f2", "nombre": "Fichaje 2", "foto": "", "video": "" }
+      ] },
+    { "id": "captura", "nombre": "Captura del año", "desc": "La screenshot que quedó en la historia.",
+      "nominados": [
+        { "id": "cap1", "nombre": "Captura 1", "foto": "assets/premios/captura1.png", "video": "" },
+        { "id": "cap2", "nombre": "Captura 2", "foto": "", "video": "" }
+      ] },
+    { "id": "frase", "nombre": "Frase del año", "desc": "Lo que no nos vamos a olvidar nunca.",
+      "nominados": [
+        { "id": "fr1", "nombre": "Frase 1", "foto": "", "video": "" },
+        { "id": "fr2", "nombre": "Frase 2", "foto": "", "video": "" }
+      ] },
+    { "id": "blooper", "nombre": "Blooper del año", "desc": "La macana más grande.",
+      "nominados": [
+        { "id": "bl1", "nombre": "Blooper 1", "foto": "", "video": "" },
+        { "id": "bl2", "nombre": "Blooper 2", "foto": "", "video": "" }
+      ] },
+    { "id": "tilteado", "nombre": "El más tilteado", "desc": "El que salta por cualquier cosa.",
+      "nominados": [
+        { "id": "t1", "nombre": "Candidato 1", "foto": "", "video": "" },
+        { "id": "t2", "nombre": "Candidato 2", "foto": "", "video": "" }
+      ] },
+    { "id": "faltador", "nombre": "El que más faltó", "desc": "El rey del DF.",
+      "nominados": [
+        { "id": "d1", "nombre": "Candidato 1", "foto": "", "video": "" },
+        { "id": "d2", "nombre": "Candidato 2", "foto": "", "video": "" }
+      ] },
+    { "id": "nick", "nombre": "Mejor nick", "desc": "El nombre más groso del año.",
+      "nominados": [
+        { "id": "n1", "nombre": "Nick 1", "foto": "", "video": "" },
+        { "id": "n2", "nombre": "Nick 2", "foto": "", "video": "" }
+      ] }
+  ]
+}
