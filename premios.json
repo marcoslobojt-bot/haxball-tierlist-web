@@ -42,6 +42,12 @@
           "nombre": "Paredes",
           "foto": "assets/premios/jug-paredes.webp",
           "video": ""
+        },
+        {
+          "id": "soul",
+          "nombre": "Soul",
+          "foto": "assets/premios/jug-soul.webp",
+          "video": ""
         }
       ]
     },
