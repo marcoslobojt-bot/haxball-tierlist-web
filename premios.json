@@ -46,25 +46,25 @@
       "nominados": [
         {
           "id": "puskas1",
-          "nombre": "Puskas 1",
+          "nombre": "Zurdo",
           "foto": "",
           "video": "assets/premios/gol-puskas1.mp4"
         },
         {
           "id": "puskas2",
-          "nombre": "Puskas 2",
+          "nombre": "Vold-",
           "foto": "",
           "video": "assets/premios/gol-puskas2.mp4"
         },
         {
           "id": "jugadon",
-          "nombre": "El jugadón",
+          "nombre": "Gerr",
           "foto": "",
           "video": "assets/premios/gol-jugadon.mp4"
         },
         {
           "id": "santiadb",
-          "nombre": "El de Santi_adb",
+          "nombre": "Santi_adb",
           "foto": "",
           "video": "assets/premios/gol-santiadb.mp4"
         }
@@ -77,25 +77,25 @@
       "nominados": [
         {
           "id": "ole1",
-          "nombre": "Ole 1",
+          "nombre": "Tinna",
           "foto": "",
           "video": "assets/premios/ole1.mp4"
         },
         {
           "id": "ole2",
-          "nombre": "Ole 2",
+          "nombre": "Cumbia Lomonaco",
           "foto": "",
           "video": "assets/premios/ole2.mp4"
         },
         {
           "id": "ole3",
-          "nombre": "Ole 3",
+          "nombre": "Cumbia Lomonaco",
           "foto": "",
           "video": "assets/premios/ole3.mp4"
         },
         {
           "id": "thewall",
-          "nombre": "The wall",
+          "nombre": "Lanus \"The Wall\" del sur",
           "foto": "",
           "video": "assets/premios/ole4.mp4"
         }
@@ -108,25 +108,25 @@
       "nominados": [
         {
           "id": "motorpsico",
-          "nombre": "El de Motor Psico",
+          "nombre": "Motor Psico",
           "foto": "",
           "video": "assets/premios/clip-motorpsico.mp4"
         },
         {
           "id": "clip2",
-          "nombre": "Clip 2",
+          "nombre": "Madueke.",
           "foto": "",
           "video": "assets/premios/clip2.mp4"
         },
         {
           "id": "clip3",
-          "nombre": "Clip 3",
+          "nombre": "Soul",
           "foto": "",
           "video": "assets/premios/clip3.mp4"
         },
         {
           "id": "clip4",
-          "nombre": "Clip 4",
+          "nombre": "Saul Goodman",
           "foto": "",
           "video": "assets/premios/clip4.mp4"
         }
@@ -139,25 +139,25 @@
       "nominados": [
         {
           "id": "fail2",
-          "nombre": "Fail 2",
+          "nombre": "Cumbia Lomonaco",
           "foto": "",
           "video": "assets/premios/fail2.mp4"
         },
         {
           "id": "fail3",
-          "nombre": "Fail 3",
+          "nombre": "Enzo",
           "foto": "",
           "video": "assets/premios/fail3.mp4"
         },
         {
           "id": "fail4",
-          "nombre": "Fail 4",
+          "nombre": "Tinna",
           "foto": "",
           "video": "assets/premios/fail4.mp4"
         },
         {
           "id": "provoleteada",
-          "nombre": "La provoleteada",
+          "nombre": "Provoleta",
           "foto": "",
           "video": "assets/premios/provoleteada.mp4"
         }
@@ -170,25 +170,25 @@
       "nominados": [
         {
           "id": "minecraft",
-          "nombre": "La noche de Minecraft",
+          "nombre": "Server de Minecraft",
           "foto": "assets/premios/ph-minecraft.webp",
           "video": ""
         },
         {
           "id": "escudo",
-          "nombre": "El escudo nuevo",
+          "nombre": "PH Campeón Copa LNEH",
           "foto": "assets/premios/ph-escudo.webp",
           "video": ""
         },
         {
           "id": "revista",
-          "nombre": "La revista PrimeHax Sports",
+          "nombre": "Victoria de Timberos frente a PH",
           "foto": "assets/premios/ph-revista.webp",
           "video": ""
         },
         {
           "id": "winnerscup",
-          "nombre": "La Winners Cup",
+          "nombre": "Haxballeritos campeón de la primera copa oficial x4",
           "foto": "assets/premios/ph-winnerscup.webp",
           "video": ""
         }
