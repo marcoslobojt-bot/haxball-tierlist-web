@@ -48,6 +48,12 @@
           "nombre": "Soul",
           "foto": "assets/premios/jug-soul.webp",
           "video": ""
+        },
+        {
+          "id": "xlr8",
+          "nombre": "Xlr8",
+          "foto": "assets/premios/jug-xlr8.webp",
+          "video": ""
         }
       ]
     },
