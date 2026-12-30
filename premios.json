@@ -215,6 +215,12 @@
           "nombre": "Provoleta",
           "foto": "",
           "video": "assets/premios/provoleteada.mp4"
+        },
+        {
+          "id": "almafuerte",
+          "nombre": "Almafuerte",
+          "foto": "",
+          "video": "assets/premios/fail-almafuerte.mp4"
         }
       ]
     },
@@ -277,6 +283,12 @@
           "nombre": "Gerr",
           "foto": "assets/premios/comp-gerr.webp",
           "video": ""
+        },
+        {
+          "id": "lanus",
+          "nombre": "Lanus \"The Wall\" del Sur",
+          "foto": "assets/premios/comp-lanus.webp",
+          "video": ""
         }
       ]
     },
@@ -307,6 +319,42 @@
           "id": "lanusbici",
           "nombre": "Lanus y su bicicleta",
           "foto": "assets/premios/meme-lanus-bici.webp",
+          "video": ""
+        },
+        {
+          "id": "lanuscuarto",
+          "nombre": "Lanus en el cuarto con Cumbia y Chamba",
+          "foto": "assets/premios/meme-lanus-cuarto.webp",
+          "video": ""
+        },
+        {
+          "id": "mitomauff",
+          "nombre": "Mitoma \"Uff\"",
+          "foto": "assets/premios/meme-mitoma-uff.webp",
+          "video": ""
+        },
+        {
+          "id": "plottwist",
+          "nombre": "El mejor plot twist del año",
+          "foto": "assets/premios/meme-plot-twist.webp",
+          "video": ""
+        },
+        {
+          "id": "pearlsiesta",
+          "nombre": "Pearl durmiendo la siesta",
+          "foto": "assets/premios/meme-pearl-siesta.webp",
+          "video": ""
+        },
+        {
+          "id": "zurdovomitando",
+          "nombre": "Zurdo \"rápido estoy vomitando\"",
+          "foto": "assets/premios/meme-zurdo-vomitando.webp",
+          "video": ""
+        },
+        {
+          "id": "caraescroto",
+          "nombre": "Caraescroto",
+          "foto": "assets/premios/meme-caraescroto.webp",
           "video": ""
         }
       ]
