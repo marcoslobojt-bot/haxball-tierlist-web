@@ -317,12 +317,21 @@ function portada(errorHash){
 }
 
 /* ---------- votacion ---------- */
+function pendientes(){
+  const ya = new Set(YO?.votadas || []);
+  return (CFG.categorias || []).filter(c => !ya.has(c.id));
+}
+
 function votacion(){
-  const cats = CFG.categorias || [];
+  const cats = pendientes();
+  const parcial = cats.length < (CFG.categorias || []).length;
   $('#app').innerHTML =
     `<div class="cab">
        <h1><span class="oro">${esc(CFG.titulo || '')}</span></h1>
-       <p>${esc(CFG.bajada || '')}</p>
+       <p>${parcial
+         ? `Ya votaste el resto. Te ${cats.length === 1 ? 'queda' : 'quedan'} ${cats.length} ${
+             cats.length === 1 ? 'categoría' : 'categorías'} por votar.`
+         : esc(CFG.bajada || '')}</p>
      </div>` +
     cats.map((c, i) => `
       <section class="cat" data-cat="${esc(c.id)}">
@@ -374,7 +383,7 @@ function aparecer(){
 }
 
 function progreso(){
-  const cats = CFG.categorias || [];
+  const cats = pendientes();
   const faltan = cats.filter(c => !ELEGIDO[c.id]);
   const n = cats.length - faltan.length;
   $('#prog').innerHTML =
@@ -413,7 +422,7 @@ window.abrirVisor = abrirVisor;
 
 /* ---------- enviar ---------- */
 async function enviar(){
-  const total = (CFG.categorias || []).length;
+  const total = pendientes().length;
   const n = Object.keys(ELEGIDO).length;
   const falta = n < total ? `\n\nTe faltan ${total - n} categorías sin votar, se mandan vacías.` : '';
   if (!confirm('Se manda una sola vez y después no se puede cambiar.' + falta + '\n\n¿Confirmás?')) return;
@@ -421,7 +430,12 @@ async function enviar(){
   const b = $('#enviar');
   b.disabled = true; b.textContent = 'Enviando…';
   const r = await api('/voto', {method:'POST', body: JSON.stringify({votos: ELEGIDO})});
-  if (r.datos.ok){ YO.yaVoto = true; gracias(); }
+  if (r.datos.ok){
+    YO.yaVoto = true;
+    YO.votadas = [...(YO.votadas || []), ...(r.datos.guardadas || Object.keys(ELEGIDO))];
+    ELEGIDO = {};
+    gracias();
+  }
   else {
     alert(r.datos.error || 'No se pudo guardar el voto.');
     b.disabled = false; b.textContent = 'Enviar mi voto';
@@ -430,6 +444,7 @@ async function enviar(){
 
 function gracias(){
   const cierra = YO.cierra ? new Date(YO.cierra) : null;
+  const faltan = pendientes();
   $('#app').innerHTML = `
     <div class="panel">
       <div class="copa">🏆</div>
@@ -437,9 +452,47 @@ function gracias(){
       <p>Gracias por votar, ${esc(YO.nombre)}.</p>
       ${cierra ? `<p>Los resultados salen el ${esc(cierra.toLocaleDateString('es-AR',
         {day:'numeric', month:'long'}))}.</p>` : ''}
-      <p style="margin-top:22px"><button class="btn ghost" onclick="verResultados()">Ver resultados</button></p>
-    </div>`;
+      ${faltan.length ? `<p style="margin-top:18px"><button class="btn" onclick="votacion()">
+        Votar las ${faltan.length} que faltan</button></p>` : ''}
+      <p style="margin-top:${faltan.length ? '10' : '22'}px">
+        <button class="btn ghost" onclick="verResultados()">Ver resultados</button></p>
+    </div>
+    ${YO.admin ? panelAdmin() : ''}`;
+  if (YO.admin) $('#reabrir').addEventListener('click', reabrir);
 }
+
+function panelAdmin(){
+  return `<div class="panel" style="max-width:540px">
+    <h2 style="font-size:19px"><span class="oro">Reabrir una categoría</span></h2>
+    <p style="font-size:13.5px">La borra de los votos de todos y la pueden volver a votar.
+       El resto de sus votos queda intacto.</p>
+    <p style="margin-top:16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+      <select id="cat-reabrir" style="background:var(--caja);color:#eceef2;border:1px solid var(--linea);
+        border-radius:9px;padding:10px 12px;font-family:inherit;font-size:14px">
+        ${(CFG.categorias || []).map(c =>
+          `<option value="${esc(c.id)}">${esc(c.nombre)}</option>`).join('')}
+      </select>
+      <button class="btn ghost" id="reabrir">Reabrir</button>
+    </p>
+    <p id="res-reabrir" style="font-size:13.5px;margin-top:4px"></p>
+  </div>`;
+}
+
+async function reabrir(){
+  const sel = $('#cat-reabrir'), b = $('#reabrir');
+  const nombre = sel.options[sel.selectedIndex].text;
+  if (!confirm(`Se va a borrar el voto de "${nombre}" de todos los que ya votaron.\n\n¿Seguro?`)) return;
+  b.disabled = true; b.textContent = 'Reabriendo…';
+  const r = await api('/reabrir', {method:'POST', body: JSON.stringify({categoria: sel.value})});
+  b.disabled = false; b.textContent = 'Reabrir';
+  $('#res-reabrir').textContent = r.datos.ok
+    ? `Listo: se reabrió para ${r.datos.votantes} ${r.datos.votantes === 1 ? 'persona' : 'personas'}.`
+    : (r.datos.error || 'No se pudo reabrir.');
+  if (r.datos.ok){
+    YO.votadas = (YO.votadas || []).filter(x => x !== sel.value);
+  }
+}
+window.votacion = votacion;
 
 async function verResultados(){
   const r = await api('/resultados');
@@ -493,7 +546,7 @@ async function arrancar(){
 
   YO = r.datos;
   $('#quien').innerHTML = `<b>${esc(YO.nombre)}</b> · <a href="#" onclick="salir();return false">salir</a>`;
-  if (YO.yaVoto) gracias(); else votacion();
+  if (YO.yaVoto && !pendientes().length) gracias(); else votacion();
 }
 function salir(){ localStorage.removeItem('premios_token'); location.reload(); }
 window.verResultados = verResultados; window.arrancar = arrancar; window.salir = salir;
